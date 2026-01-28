@@ -1,0 +1,10 @@
+calc.exe : main.o validate.o file.o contact.o
+	gcc -o calc.exe main.o validate.o file.o contact.o
+main.o : main.c
+	gcc -c main.c
+validate.o : validate.c
+	gcc -c validate.c
+file.o : file.c
+	gcc -c file.c
+contact.o : contact.c
+	gcc -c contact.c
