@@ -1,0 +1,10 @@
+# Compiled files
+*.o
+*.out
+*.exe
+
+# Temporary files
+*.swp
+
+# OS files
+.DS_Store
